@@ -156,6 +156,7 @@ img { display: block; width: 100%; }
 .timeline time { color: var(--blue); font-size: .72rem; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; }
 .timeline h4 { margin: .26rem 0 .38rem; font: 600 1.03rem/1.28 var(--display); }
 .timeline p { margin: .16rem 0 0; color: var(--muted); font-size: .77rem; line-height: 1.52; }
+.timeline p.education-degree { color: var(--ink); font-size: .88rem; font-weight: 600; }
 
 .community-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 75px; }
 #service, #talks { scroll-margin-top: 92px; }
