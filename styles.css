@@ -168,6 +168,8 @@ img { display: block; width: 100%; }
 .community-socials { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; max-width: 330px; margin-top: 14px; }
 .community-socials a { min-width: 0; text-align: center; text-decoration: none; }
 .community-socials img { display: block; width: 100%; aspect-ratio: 1; object-fit: contain; background: white; }
+.community-socials .qr-frame { aspect-ratio: 1; overflow: hidden; background: white; }
+.community-socials .qr-frame img { height: 100%; object-fit: cover; object-position: 50% 85%; transform: scale(1.35); transform-origin: 50% 75%; }
 .community-socials a span { margin: 7px 0 0; font-size: .65rem; letter-spacing: 0; text-transform: none; overflow-wrap: anywhere; }
 .talk-list li { display: grid; grid-template-columns: 88px 1fr; gap: 18px; padding: 14px 0; border-bottom: 1px dotted var(--line); }
 .talk-list time { color: var(--blue); font-size: .72rem; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; }
